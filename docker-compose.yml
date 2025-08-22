@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  flip7:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - ./data:/app/data
+    develop:
+      watch:
+        - action: sync
+          path: .
+          target: .

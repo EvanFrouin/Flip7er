@@ -1,0 +1,114 @@
+{
+  "current_score": 272,
+  "tours": [
+    {
+      "tour_number": 1,
+      "score_debut": 0,
+      "score_virtuel_max": 28,
+      "score_fin": 28,
+      "cartes_utilisees": [
+        "9",
+        "7",
+        "1",
+        "11"
+      ]
+    },
+    {
+      "tour_number": 2,
+      "score_debut": 28,
+      "score_virtuel_max": 53,
+      "score_fin": 53,
+      "cartes_utilisees": [
+        "3",
+        "10",
+        "5",
+        "7"
+      ]
+    },
+    {
+      "tour_number": 3,
+      "score_debut": 53,
+      "score_virtuel_max": 63,
+      "score_fin": 63,
+      "cartes_utilisees": [
+        "6",
+        "4"
+      ]
+    },
+    {
+      "tour_number": 4,
+      "score_debut": 63,
+      "score_virtuel_max": 82,
+      "score_fin": 63,
+      "cartes_utilisees": [
+        "9",
+        "10"
+      ]
+    },
+    {
+      "tour_number": 5,
+      "score_debut": 63,
+      "score_virtuel_max": 89,
+      "score_fin": 89,
+      "cartes_utilisees": [
+        "8",
+        "11",
+        "7"
+      ]
+    },
+    {
+      "tour_number": 6,
+      "score_debut": 89,
+      "score_virtuel_max": 145,
+      "score_fin": 145,
+      "cartes_utilisees": [
+        "+10",
+        "3",
+        "+2",
+        "2",
+        "6",
+        "10",
+        "12",
+        "11"
+      ]
+    },
+    {
+      "tour_number": 7,
+      "score_debut": 145,
+      "score_virtuel_max": 181,
+      "score_fin": 181,
+      "cartes_utilisees": [
+        "10",
+        "7",
+        "0",
+        "11",
+        "8"
+      ]
+    },
+    {
+      "tour_number": 8,
+      "score_debut": 181,
+      "score_virtuel_max": 194,
+      "score_fin": 194,
+      "cartes_utilisees": [
+        "7",
+        "6"
+      ]
+    },
+    {
+      "tour_number": 9,
+      "score_debut": 194,
+      "score_virtuel_max": 272,
+      "score_fin": 272,
+      "cartes_utilisees": [
+        "8",
+        "12",
+        "9",
+        "x2",
+        "10"
+      ]
+    }
+  ],
+  "tour_courant": 10,
+  "color": "#46AB86"
+}

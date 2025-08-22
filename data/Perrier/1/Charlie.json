@@ -1,0 +1,101 @@
+{
+  "current_score": 155,
+  "tours": [
+    {
+      "tour_number": 1,
+      "score_debut": 0,
+      "score_virtuel_max": 31,
+      "score_fin": 31,
+      "cartes_utilisees": [
+        "0",
+        "4",
+        "+8",
+        "7",
+        "12"
+      ]
+    },
+    {
+      "tour_number": 2,
+      "score_debut": 31,
+      "score_virtuel_max": 37,
+      "score_fin": 31,
+      "cartes_utilisees": [
+        "6"
+      ]
+    },
+    {
+      "tour_number": 3,
+      "score_debut": 31,
+      "score_virtuel_max": 105,
+      "score_fin": 105,
+      "cartes_utilisees": [
+        "5",
+        "7",
+        "6",
+        "9",
+        "10",
+        "x2"
+      ]
+    },
+    {
+      "tour_number": 4,
+      "score_debut": 105,
+      "score_virtuel_max": 131,
+      "score_fin": 105,
+      "cartes_utilisees": [
+        "7",
+        "8",
+        "+6",
+        "5"
+      ]
+    },
+    {
+      "tour_number": 5,
+      "score_debut": 105,
+      "score_virtuel_max": 121,
+      "score_fin": 121,
+      "cartes_utilisees": [
+        "10",
+        "6"
+      ]
+    },
+    {
+      "tour_number": 6,
+      "score_debut": 121,
+      "score_virtuel_max": 129,
+      "score_fin": 121,
+      "cartes_utilisees": [
+        "8"
+      ]
+    },
+    {
+      "tour_number": 7,
+      "score_debut": 121,
+      "score_virtuel_max": 155,
+      "score_fin": 155,
+      "cartes_utilisees": [
+        "+2",
+        "12",
+        "11",
+        "6",
+        "3"
+      ]
+    },
+    {
+      "tour_number": 8,
+      "score_debut": 155,
+      "score_virtuel_max": 201,
+      "score_fin": 155,
+      "cartes_utilisees": [
+        "8",
+        "6",
+        "7",
+        "11",
+        "9",
+        "5"
+      ]
+    }
+  ],
+  "tour_courant": 9,
+  "color": "#5E3E29"
+}

@@ -1,0 +1,262 @@
+:root{
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+  --primary: #8dced5;
+  --primary-dark: #8dced5;
+  --danger: #dc2626;
+  --danger-dark: #b91c1c;
+  --bg: #f9fafb;
+  --card-bg: #ffffff;
+  --text: #1f2937;
+}
+*{box-sizing:border-box}
+
+
+/* body{margin:0;padding:12px;background:#f7f7f8;color:#111} */
+
+/* main{max-width:480px;margin:0 auto} */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f3f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  main {
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+header {
+    background: #8dced5;
+    color: white;
+    padding: 1rem 1.5rem;
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+  }
+.hidden{display:none}
+h1{font-size:1.6rem;margin:8px 0}
+.row{display:flex;gap:6px}
+button{flex:1;padding:12px;border-radius:12px;border:0;font-weight:600}
+#playerForm{margin-top:12px}
+input{width:100%;padding:10px;margin:6px 0;border-radius:8px;border:1px solid #ddd}
+.score-large{font-size:36px;text-align:center;padding:1px;font-weight: 700;}
+.titrePlay{font-size:24px;text-align:center;padding:10px}
+.cards-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0}
+.card{background:#ecdcb7;color:#685e64;border-radius:8px;padding:14px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,0.08);font-weight:700}
+.bonus-row{display:grid;gap:8px;margin:8px 0;grid-template-columns:repeat(3,1fr)}
+.bonus{flex:1;padding:10px;border-radius:10px;background:#ffb13b;color:#ef7b60;-webkit-text-stroke:1px #685e64;text-align:center;font-weight:700}
+.virtual-row{display:flex;justify-content:space-between;padding:10px 0;font-size:18px}
+.actions{display:flex;gap:8px;margin-top:8px}
+.lost{background:#d35847;color:#fff}
+.stop{background:#8dced5;color:#fff}
+.next{width:100%;gap:4px;margin-top:4px;background:#6c7275;color:#fff;text-align:center;}
+.small{font-size:12px;color:#666;margin-top:6px}
+@media (min-width:420px){.cards-grid{grid-template-columns:repeat(5,1fr)}}
+.card.selected {
+border-color: #bb83b1;
+box-shadow: 0 0 12px #3f3e9d;
+}
+
+.card {
+border: 2px solid transparent;
+padding: 10px 20px;
+margin: 5px;
+border-radius: 6px;
+font-size: 18px;
+user-select: none;
+cursor: pointer;
+transition: border-color 0.3s ease;
+}
+.card:active {
+transform: scale(0.95);
+}
+button:disabled {
+opacity: 0.5;
+pointer-events: none;
+}
+@keyframes flash-green {
+0% { box-shadow: 0 0 0px rgba(0,255,0,0.7); }
+50% { box-shadow: 0 0 12px rgba(0,255,0,0.9); }
+100% { box-shadow: 0 0 0px rgba(0,255,0,0.0); }
+}
+@keyframes flash-red {
+0% { box-shadow: 0 0 0px rgba(255,0,0,0.7); }
+50% { box-shadow: 0 0 12px rgba(255,0,0,0.9); }
+100% { box-shadow: 0 0 0px rgba(255,0,0,0.0); }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+th, td {
+  text-align: left;
+  padding: 0.8rem;
+  border-bottom: 1px solid #ddd;
+}
+th {
+  background-color: #8dced5;
+  color: white;
+}
+tr:hover {
+  background-color: #f4f8fb;
+}
+caption {
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+#lastUpdated {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+  text-align: center;
+}
+.next{
+  width:100%;
+  gap:8px;
+  margin-top:8px;
+  background:#6c7275;
+  color:#fff;
+  text-align:center;
+}
+
+.btn-danger {
+  background-color: var(--danger);
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: var(--danger-dark);
+}
+
+.btn-refresh {
+  background-color: var(--primary);
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.btn-refresh:hover {
+  background-color: var(--primary-dark);
+}
+
+@media (max-width: 600px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  thead tr {
+    display: none;
+  }
+
+  tr {
+    margin-bottom: 0.8rem;
+    background-color: var(--card-bg);
+    padding: 0.8rem;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+
+  td {
+    padding: 0.4rem 0;
+  }
+
+  td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.2rem;
+    color: var(--primary-dark);
+  }
+}
+
+
+label {
+  display: block;
+  margin-bottom: 0.8rem;
+  color: #34495e;
+  font-weight: 600;
+}
+
+/* INDEX */
+input[name="partie"] {
+  width: 100%;
+  padding: 0.6rem 2rem 0.6rem 0.6rem; /* espace à droite pour la flèche */
+  border: 1.8px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-top: 0.3rem;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+  background: url('data:image/svg+xml;utf8,<svg fill="%23666" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>') no-repeat right 0.6rem center;
+  background-size: 1rem;
+}
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1.8px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-top: 0.3rem;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+input[type="text"]:focus,
+input[name="partie"]:focus,
+input[type="number"]:focus {
+  border-color: #8dced5;
+  outline: none;
+}
+
+button[type="submit"] {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.8rem;
+  background: #8dced5;
+  color: white;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.3s;
+}
+/* button:hover {
+  background: #1f618d;
+} */
+
+.btn-group {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+.btn-group button {
+  flex: 1;
+  background: white;
+  color: #8dced5;
+  border: 2px solid #8dced5;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 0.8rem;
+  transition: background-color 0.3s, color 0.3s;
+}
+.btn-group button:hover {
+  background: #8dced5;
+  color: white;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Flip7</title>
+<link rel="stylesheet" href="/flip7/styles.css">
+<style>
+</style>
+</head>
+<body onload="chargerParties()">
+<main>
+  <header>
+    <div><a href="/flip7" style="text-decoration: none; color: inherit;">Flip7</a></div>
+  </header>
+  <form id="startForm" autocomplete="off">
+    <label for="partie">Nom de la partie :</label>
+    <input id="partie" list="choices" name="partie" placeholder="Nom de la partie" required maxlength="30" />
+    <datalist id="choices"></datalist>
+    
+    <label for="session">Numéro de session :</label>
+    <input type="number" id="session" name="session" value="1" min="1" required />
+    
+    <label for="joueur">Nom du joueur :</label>
+    <input type="text" id="joueur" name="joueur" required maxlength="30" />
+    
+    <button type="submit">Commencer</button>
+  </form>
+
+  <div class="btn-group">
+    <button id="btnGestion" type="button">Gestion</button>
+    <button id="btnSpec" type="button">Spec</button>
+  </div>
+</main>
+
+<script>
+  document.getElementById('startForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const partie = e.target.partie.value.trim();
+    const session = e.target.session.value.trim();
+    const joueur = e.target.joueur.value.trim();
+    if (!partie || !session || !joueur) {
+      alert('Merci de remplir tous les champs.');
+      return;
+    }
+    window.location.href = `/flip7/play/${encodeURIComponent(partie)}/${encodeURIComponent(session)}/${encodeURIComponent(joueur)}`;
+  });
+
+  document.getElementById('btnGestion').addEventListener('click', () => {
+    const url = `/flip7/admin`;
+    window.location.href = url;
+  });
+
+  document.getElementById('btnSpec').addEventListener('click', () => {
+    const partie = document.getElementById('partie').value.trim();
+    const session = document.getElementById('session').value.trim();
+    if (!partie || !session ) {
+      alert('Merci de remplir tous les champs avant d\'aller à Spec.');
+      return;
+    }
+    // Remplace ici par l'URL voulue
+    const url = `/flip7/spec/${encodeURIComponent(partie)}/${encodeURIComponent(session)}`;
+    window.location.href = url;
+  });
+
+  async function chargerParties() {
+    try {
+      const datalist = document.getElementById('choices');
+      const res = await fetch('/flip7/api/admin/parties');
+      if (!res.ok) throw new Error('Erreur réseau');
+      const data = await res.json();
+      datalist.innerHTML = data.parties.map(p => `<option value="${p.partie}">`).join('');
+    } catch (err) {
+      console.error('Erreur lors du chargement des parties:', err);
+    }
+  }
+</script>
+</body>
+</html>

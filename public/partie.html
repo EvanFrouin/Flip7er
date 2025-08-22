@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flip 7 - Score</title>
+  <link rel="stylesheet" href="/flip7/styles.css">
+</head>
+<body>
+  <main id="app">
+  <header>
+    <div><a href="/flip7" style="text-decoration: none; color: inherit;">Flip7</a></div>
+    <div id="captionPlay">Vue Joueur</div>
+  </header>
+    <section id="game" >
+      <div class="score-large" id="currentScore">0</div>
+      <div class="cards-grid" id="mainCards"></div>
+      <div class="bonus-row" id="bonusCards"></div>
+      <div class="virtual-row">
+        <div>Score virtuel</div>
+        <div id="virtualScore">0</div>
+      </div>
+      <section id="flip7Bonus">🎉 FLIP 7 ! +15 points 🎉</section>
+      <div class="actions">
+        <button id="lostBtn" class="lost">Perdu</button>
+        <button id="stopBtn" class="stop">Stop</button>
+      </div>
+      <div class="small">Tour: <span id="tourNumber">1</span></div>
+      <button id="nextBtn" class="next">Partie suivante</button>
+    </section>
+  </main>
+  <script src="/flip7/app.js"></script>
+</body>
+</html>

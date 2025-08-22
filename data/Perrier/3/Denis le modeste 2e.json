@@ -1,0 +1,121 @@
+{
+  "current_score": 222,
+  "tours": [
+    {
+      "tour_number": 1,
+      "score_debut": 0,
+      "score_virtuel_max": 32,
+      "score_fin": 32,
+      "cartes_utilisees": [
+        "2",
+        "7",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "tour_number": 2,
+      "score_debut": 32,
+      "score_virtuel_max": 32,
+      "score_fin": 32,
+      "cartes_utilisees": []
+    },
+    {
+      "tour_number": 3,
+      "score_debut": 32,
+      "score_virtuel_max": 38,
+      "score_fin": 38,
+      "cartes_utilisees": [
+        "6"
+      ]
+    },
+    {
+      "tour_number": 4,
+      "score_debut": 38,
+      "score_virtuel_max": 60,
+      "score_fin": 60,
+      "cartes_utilisees": [
+        "9",
+        "3",
+        "10"
+      ]
+    },
+    {
+      "tour_number": 1,
+      "score_debut": 60,
+      "score_virtuel_max": 91,
+      "score_fin": 91,
+      "cartes_utilisees": [
+        "9",
+        "12",
+        "10"
+      ]
+    },
+    {
+      "tour_number": 2,
+      "score_debut": 91,
+      "score_virtuel_max": 91,
+      "score_fin": 91,
+      "cartes_utilisees": []
+    },
+    {
+      "tour_number": 3,
+      "score_debut": 91,
+      "score_virtuel_max": 126,
+      "score_fin": 126,
+      "cartes_utilisees": [
+        "11",
+        "10",
+        "8",
+        "6"
+      ]
+    },
+    {
+      "tour_number": 4,
+      "score_debut": 126,
+      "score_virtuel_max": 162,
+      "score_fin": 162,
+      "cartes_utilisees": [
+        "12",
+        "9",
+        "5",
+        "3",
+        "7"
+      ]
+    },
+    {
+      "tour_number": 5,
+      "score_debut": 162,
+      "score_virtuel_max": 162,
+      "score_fin": 162,
+      "cartes_utilisees": []
+    },
+    {
+      "tour_number": 1,
+      "score_debut": 162,
+      "score_virtuel_max": 188,
+      "score_fin": 188,
+      "cartes_utilisees": [
+        "12",
+        "8",
+        "6",
+        "0"
+      ]
+    },
+    {
+      "tour_number": 2,
+      "score_debut": 188,
+      "score_virtuel_max": 222,
+      "score_fin": 222,
+      "cartes_utilisees": [
+        "11",
+        "8",
+        "2",
+        "3",
+        "10"
+      ]
+    }
+  ],
+  "tour_courant": 3,
+  "color": "#D77636"
+}
